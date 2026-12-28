@@ -73,7 +73,7 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
     if (blouseName.length > 24) {
-      orderError.textContent = "Le nom à floquer doit contenir 24 caractères maximum.";
+      orderError.textContent = "Le nom à floquer doit contenir 15 caractères maximum.";
       return;
     }
     if (addPromo === "Oui" && !textPromo) {
